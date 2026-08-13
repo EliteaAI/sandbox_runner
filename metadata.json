@@ -1,0 +1,10 @@
+{
+  "name": "Sandbox Runner",
+  "version": "0.1.0",
+  "depends_on": [],
+  "init_after": [],
+  "order_weight": 100,
+  "version_requirements": {
+    "pylon": ">= 1.2.19"
+  }
+}
